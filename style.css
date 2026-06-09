@@ -1,0 +1,87 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+
+
+
+footer{
+    font-size: 1.15em;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    margin-left: 1.25em;
+}
+
+
+.profile-pic{
+    width:150px;
+    height:150px;
+    border-radius:35%;
+    object-fit:cover;
+    margin-bottom:15px;
+    border: #eee solid 2px;
+}
+
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+nav{
+    background:#444;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+}
+
+.skill{
+    display:inline-block;
+    background:skyblue;
+    padding:10px 15px;
+    margin:10px;
+    border-radius:5px;
+}
+
+.project{
+    background:#eee;
+    padding:15px;
+    margin-top:15px;
+    border-radius:8px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+button:hover{
+    opacity:0.8;
+}
+
+#message{
+    margin-top:15px;
+    font-weight:bold;
+}
